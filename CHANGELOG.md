@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-16)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`0270839`](https://github.com/stdlib-js/stdlib/commit/02708398c93edcf62112074b9074907e221e91e1) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/logpdf` [(#17526)](https://github.com/stdlib-js/stdlib/pull/17526) _(by Razeen Shaheed)_
 -   [`5912df8`](https://github.com/stdlib-js/stdlib/commit/5912df8bf62b09496e379dfb505ad3c1ad48fb0c) - **docs:** fix negative zero return annotations in `stats/base/dists/*` [(#17007)](https://github.com/stdlib-js/stdlib/pull/17007) _(by Philipp Burckhardt)_
 -   [`72cf0ed`](https://github.com/stdlib-js/stdlib/commit/72cf0edb51bfc20fe9b644fb64de03242f01966d) - **docs:** fix incorrect return annotations [(#15830)](https://github.com/stdlib-js/stdlib/pull/15830) _(by anee3)_
 -   [`2498242`](https://github.com/stdlib-js/stdlib/commit/24982425e037f773cf22d504b9b235a49c04d23b) - **test:** migrate `stats/base/dists/uniform/logpdf` to ULP-based assertions [(#14210)](https://github.com/stdlib-js/stdlib/pull/14210) _(by Philipp Burckhardt)_
@@ -28,10 +29,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   anee3
 
 </section>
